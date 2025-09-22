@@ -1,0 +1,67 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(to right, #005BAC,#4DA6FF);
+    background-size: cover;
+    color: #fff;
+  }
+  .login-container {
+    background: rgba(0, 0, 0, 0.7);
+    padding: 60px;
+    border-radius: 20px;
+    text-align: center;
+    width: 600px;
+  }
+  h1 {
+    font-size: 2em;
+    margin-bottom: 20px;
+  }
+  input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+    font-size: 1em;
+  }
+  input::placeholder {
+    color: #ccc;
+  }
+  .forgot-password {
+    font-size: 0.8em;
+    color: #bbb;
+    text-decoration: underline;
+    margin: 10px 0;
+    display: block;
+  }
+  button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background: linear-gradient(to right, #005BAC,#4DA6FF);
+    color: #fff;
+    font-size: 1em;
+    cursor: pointer;
+  }
+  button:hover {
+    opacity: 0.9;
+  }
+  .signup {
+    font-size: 0.8em;
+    color: #bbb;
+    margin-top: 20px;
+  }
+  .signup a {
+    color: #6b48ff;
+    text-decoration: none;
+  }
+  .signup a:hover {
+    text-decoration: underline;
+  }

@@ -1,0 +1,145 @@
+/* Tema Dark padrão */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background:  white;
+  color:;
+  transition: background 0.3s, color 0.3s;
+}
+
+
+/* Botão de modo */
+.toggle-mode {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  background: #444;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.toggle-mode:hover {
+  background: #666;
+}
+
+/* Carrossel */
+.carousel {
+  position: relative;
+  width: 80%;
+  height:300px;
+  margin: 10px auto;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.5);
+}
+
+.slides {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+  width: 100%;
+}
+
+.slides img {
+  width: 100%;
+  flex-shrink: 0;
+  border-radius: 10px;
+}
+
+/* Botões do carrossel */
+.btn-prev, .btn-next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.5);
+  border: none;
+  color: white;
+  font-size: 2rem;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.btn-prev:hover, .btn-next:hover {
+  background: rgba(0,0,0,0.8);
+}
+
+.btn-prev { left: 10px; }
+.btn-next { right: 10px; }
+
+/* ================== HEADER ================== */
+header .navbar {
+  background: rgba(0, 0, 0, 0.7) !important; /* vidro fosco escuro */
+  backdrop-filter: blur(10px); /* efeito blur */
+  padding: 15px 30px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+/* Marca / Logo */
+header .navbar-brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #fff !important;
+  transition: 0.3s;
+}
+header .navbar-brand:hover {
+  color: #4DA6FF !important;
+}
+
+/* Links do menu */
+header .nav-link {
+  color: #ddd !important;
+  margin: 0 10px;
+  transition: 0.3s;
+}
+header .nav-link:hover {
+  color: #4DA6FF !important;
+}
+header .nav-link.active {
+  color: #4DA6FF !important;
+  font-weight: bold;
+}
+
+/* Dropdown */
+header .dropdown-menu {
+  background: rgba(0, 0, 0, 0.85);
+  border: none;
+  border-radius: 10px;
+  overflow: hidden;
+}
+header .dropdown-item {
+  color: #fff;
+  transition: 0.3s;
+}
+header .dropdown-item:hover {
+  background: #4DA6FF;
+  color: #fff;
+}
+
+/* Botão de busca */
+header .form-control {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  color: #fff;
+  border-radius: 10px;
+}
+header .form-control::placeholder {
+  color: #ccc;
+}
+header .btn {
+  border-radius: 10px;
+  background: linear-gradient(to right, #005BAC, #4DA6FF);
+  border: none;
+  color: #fff;
+  transition: 0.3s;
+}
+header .btn:hover {
+  opacity: 0.9;
+}
+.mapa{
+width: 100%;
+
+}
